@@ -2,4 +2,4 @@
 
 Appunti scolastici della Classe 1EI 
 
-Diritto: `./Diritto.md`
+Diritto ed Economia: `./Diritto.md`

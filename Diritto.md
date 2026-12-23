@@ -1,4 +1,4 @@
-# Appunti di Diritto ed Economia
+# Appunti di Diritto
 
 ## Capitolo 1: Le Regole, le Norme e il Diritto
 
@@ -198,7 +198,7 @@ In scala gerarchica, le fonti sono classificate per importanza (ci sono fonti ch
 
   * Paesi fuori dall'UE.
 
-## Capitolo 3: Economia
+# Appunti di Economia
 
 ### Risorse, Beni e Bisogni
 
